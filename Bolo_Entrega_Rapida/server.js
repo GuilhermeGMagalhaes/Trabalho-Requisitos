@@ -155,6 +155,7 @@ app.post('/api/pedidos', (req, res) => {
       comprimento,
       area,
       formato,
+      camadas,
       sabor,
       recheio,
       sinal,
@@ -169,6 +170,7 @@ app.post('/api/pedidos', (req, res) => {
       !altura ||
       !comprimento ||
       !formato ||
+      !camadas ||
       !sabor ||
       !recheio
     ) {
@@ -196,6 +198,7 @@ app.post('/api/pedidos', (req, res) => {
       comprimento: Number(comprimento),
       area: Number(area),
       formato,
+      camadas: Number(camadas),
       sabor,
       recheio,
       sinal: Number(sinal),
